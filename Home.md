@@ -1,4 +1,4 @@
-Welcome to the Curso_Robotica wiki!
+#Welcome to the Curso_Robotica wiki!
 
 Stage 1.  (animación) 
 
