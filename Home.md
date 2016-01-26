@@ -1,8 +1,8 @@
 #Welcome to the Curso_Robotica wiki!
 
-Stage 1.  (animación) 
+##Stage 1.  (animación) 
 
-Conociendo Arduino. (Título)
+###Conociendo Arduino. (Título)
 
 Vídeo de introducción con dibujos, narrando lo siguiente: (3 minutos)
 
